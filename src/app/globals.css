@@ -86,14 +86,6 @@ body {
   background: var(--fill, var(--color-wine));
 }
 
-@media (hover: hover) {
-  .btn:hover::before {
-    transform: none;
-  }
-  .btn:hover {
-    color: var(--hover-color, var(--color-paper));
-  }
-}
 
 .link-line {
   background: linear-gradient(currentColor, currentColor) left bottom / 100% 1px no-repeat;
@@ -108,6 +100,16 @@ body {
   }
 }
 
+}
+
+/* unlayered on purpose: must beat text-* utilities on hover */
+@media (hover: hover) {
+  .btn:hover::before {
+    transform: none;
+  }
+  .btn:hover {
+    color: var(--hover-color, var(--color-paper));
+  }
 }
 
 /* reveal */

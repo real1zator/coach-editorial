@@ -46,3 +46,5 @@ public/swe-worker*
 
 # screenshots
 _shots/
+
+.vercel

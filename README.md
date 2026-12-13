@@ -1,5 +1,6 @@
 # Alexandra Orlova — сайт коуча (RU / EN)
-n**Сайт:** https://coach-editorial.vercel.app
+
+**Сайт:** https://coach-editorial.vercel.app
 
 Двуязычный сайт личного бренда: коучинг, терапия, психология. Next.js 16 (App Router) + Tailwind CSS 4 + PWA (Serwist).
 
